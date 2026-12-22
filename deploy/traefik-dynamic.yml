@@ -1,0 +1,26 @@
+# 사이트 주소를 바꾸려면 아래 Host(`...`) 두 군데를 고치세요.
+http:
+  routers:
+    site:
+      rule: Host(`ctf.hacklipse.kr`)
+      entryPoints: [websecure]
+      service: site
+      tls:
+        certResolver: le
+    site-to-https:
+      rule: Host(`ctf.hacklipse.kr`)
+      entryPoints: [web]
+      service: site
+      middlewares: [to-https]
+
+  middlewares:
+    to-https:
+      redirectScheme:
+        scheme: https
+        permanent: true
+
+  services:
+    site:
+      loadBalancer:
+        servers:
+          - url: http://host.docker.internal:3000

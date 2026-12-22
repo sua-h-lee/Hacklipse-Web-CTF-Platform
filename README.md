@@ -4,6 +4,7 @@
 
 - 왜 이렇게 만들었는지: [docs/DESIGN.md](docs/DESIGN.md)
 - 어떤 기능이 있는지: [docs/SPEC.md](docs/SPEC.md)
+- 서버에 배포하는 방법: [docs/DEPLOY.md](docs/DEPLOY.md)
 
 > 문제 소스코드는 이 저장소에 없어요. 별도의 비공개 저장소(`challenges`)에 있어요.
 

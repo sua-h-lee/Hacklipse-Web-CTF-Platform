@@ -7,3 +7,6 @@ uploads/
 
 node_modules/
 .DS_Store
+
+# Traefik 인증서 저장소
+deploy/letsencrypt/
