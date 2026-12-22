@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>관리자 · HACKLIPSE Web Team Practice CTF</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main>
+    <section class="block tight">
+      <div class="block-label">Admin<span class="note">관리자</span></div>
+      <div class="block-body"><h1 class="statement">대회와 문제, 참가자를 관리해요.</h1></div>
+    </section>
+    <section class="block">
+      <nav class="block-label admin-side" id="side">
+        <button data-view="competitions">대회</button>
+        <button data-view="challenges">문제</button>
+        <button data-view="announcements">공지사항</button>
+        <button data-view="users">참가자</button>
+        <button data-view="submissions">제출 기록</button>
+        <button data-view="instances">인스턴스</button>
+      </nav>
+      <div class="block-body" id="view"></div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

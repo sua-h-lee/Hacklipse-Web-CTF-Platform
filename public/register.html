@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>회원가입 · HACKLIPSE Web Team Practice CTF</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">HACKLIPSE Web Team Practice CTF</a>
+    <nav class="topbar-links"><a href="/login">로그인</a><a href="/register" class="current">회원가입</a></nav>
+  </header>
+  <main>
+    <section class="block auth-center">
+      <div class="block-label">Join<span class="note">회원가입</span></div>
+      <div class="block-body">
+        <h1 class="statement">계정 하나로 모든 대회에.<br>아이디는 점수판에 그대로 표시돼요.</h1>
+        <form id="form" class="auth-form">
+          <label><span>아이디 (영문, 숫자, _ 3~20자)</span><input name="username" autocomplete="username" required maxlength="20"></label>
+          <label><span>이메일</span><input name="email" type="email" autocomplete="email" required></label>
+          <label><span>비밀번호 (8자 이상)</span><input name="password" type="password" autocomplete="new-password" required minlength="8"></label>
+          <label><span>비밀번호 확인</span><input name="password2" type="password" autocomplete="new-password" required minlength="8"></label>
+          <div id="error" class="form-error"></div>
+          <button class="primary" type="submit">가입하기 →</button>
+        </form>
+        <p class="auth-switch">이미 계정이 있나요? <a href="/login">로그인</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+</html>

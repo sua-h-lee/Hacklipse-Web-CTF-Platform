@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>내 정보 · HACKLIPSE Web Team Practice CTF</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="doc">
+    <section class="doc-hero">
+      <h1 class="doc-title" id="me-name"></h1>
+      <p class="doc-sub" id="me-email"></p>
+      <div class="pills" id="me-pills"></div>
+    </section>
+    <section class="doc-section">
+      <div class="doc-head">Records</div>
+      <div class="doc-body" id="summary"></div>
+    </section>
+    <section class="doc-section">
+      <div class="doc-head">Password Reset</div>
+      <div class="doc-body">
+        <p class="doc-note">비밀번호를 바꾸면 다른 기기에서는 로그아웃돼요.</p>
+        <form id="pw-form" class="auth-form">
+          <label><span>현재 비밀번호</span><input name="current" type="password" autocomplete="current-password" required></label>
+          <label><span>새 비밀번호 (8자 이상)</span><input name="next" type="password" autocomplete="new-password" required minlength="8"></label>
+          <label><span>새 비밀번호 확인</span><input name="next2" type="password" autocomplete="new-password" required minlength="8"></label>
+          <div id="pw-error" class="form-error"></div>
+          <button class="primary" type="submit">변경하기 →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/me.js"></script>
+</body>
+</html>

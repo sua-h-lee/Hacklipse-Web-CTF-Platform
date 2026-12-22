@@ -1,0 +1,9 @@
+# 비밀 값과 데이터: 절대 GitHub에 올리지 않아요
+.env
+*.db
+*.db-shm
+*.db-wal
+uploads/
+
+node_modules/
+.DS_Store

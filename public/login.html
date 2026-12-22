@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로그인 · HACKLIPSE Web Team Practice CTF</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-intro>
+  <header class="topbar">
+    <a href="/" class="brand">HACKLIPSE Web Team Practice CTF</a>
+    <nav class="topbar-links"><a href="/login" class="current">로그인</a><a href="/register">회원가입</a></nav>
+  </header>
+  <main>
+    <section class="block auth-center">
+      <div class="block-label">Sign In<span class="note">로그인</span></div>
+      <div class="block-body">
+        <h1 class="statement">다시 오신 걸 환영해요.<br>로그인하고 대회에 참가하세요.</h1>
+        <form id="form" class="auth-form">
+          <label><span>아이디 또는 이메일</span><input name="username" autocomplete="username" required></label>
+          <label><span>비밀번호</span><input name="password" type="password" autocomplete="current-password" required></label>
+          <div id="error" class="form-error"></div>
+          <button class="primary" type="submit">로그인 →</button>
+        </form>
+        <p class="auth-switch">계정이 없나요? <a href="/register">회원가입</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
