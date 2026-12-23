@@ -2,13 +2,13 @@
 http:
   routers:
     site:
-      rule: Host(`ctf.hacklipse.kr`)
+      rule: Host(`webctf.hacklipse.kr`)
       entryPoints: [websecure]
       service: site
       tls:
         certResolver: le
     site-to-https:
-      rule: Host(`ctf.hacklipse.kr`)
+      rule: Host(`webctf.hacklipse.kr`)
       entryPoints: [web]
       service: site
       middlewares: [to-https]

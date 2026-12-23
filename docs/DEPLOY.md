@@ -3,7 +3,7 @@
 구성:
 
 ```
-참가자 ──HTTPS──▶ ctf.hacklipse.kr ──▶ Traefik(443) ──▶ 사이트(node, 172.17.0.1:3000)
+참가자 ──HTTPS──▶ webctf.hacklipse.kr ──▶ Traefik(443) ──▶ 사이트(node, 172.17.0.1:3000)
 참가자 ──HTTP───▶ c1-xxxx.chall.hacklipse.kr ──▶ Traefik(80) ──▶ 인스턴스 컨테이너(전용 네트워크)
 ```
 
@@ -15,9 +15,9 @@
 
 - Lightsail: Ubuntu 24.04, Dual-stack, 고정 IP 연결, 방화벽 22/80/443만 열기 (3000은 열지 않음)
 - 가비아 DNS (둘 다 A 레코드, 값은 고정 IP)
-  - `ctf` → 고정 IP
+  - `webctf` → 고정 IP
   - `*.chall` → 고정 IP
-- 확인: 내 Mac에서 `dig +short ctf.hacklipse.kr`, `dig +short abc.chall.hacklipse.kr` 가 고정 IP를 보여주면 OK
+- 확인: 내 Mac에서 `dig +short webctf.hacklipse.kr`, `dig +short abc.chall.hacklipse.kr` 가 고정 IP를 보여주면 OK
 
 ## 1. Docker, Node 설치
 
@@ -82,7 +82,7 @@ docker compose -f deploy/docker-compose.yml up -d
 docker logs traefik
 ```
 
-사이트 주소가 `ctf.hacklipse.kr` 가 아니라면 `deploy/traefik-dynamic.yml` 의 `Host(...)` 두 군데를 고쳐요.
+사이트 주소가 `webctf.hacklipse.kr` 가 아니라면 `deploy/traefik-dynamic.yml` 의 `Host(...)` 두 군데를 고쳐요.
 
 ## 5. 사이트 자동 실행 (systemd)
 
@@ -99,7 +99,7 @@ systemctl status ctf
 
 ## 6. 확인 · 관리자 만들기
 
-1. 브라우저에서 `https://ctf.hacklipse.kr` 접속 (처음엔 인증서 발급에 몇십 초 걸릴 수 있어요)
+1. 브라우저에서 `https://webctf.hacklipse.kr` 접속 (처음엔 인증서 발급에 몇십 초 걸릴 수 있어요)
 2. 회원가입
 3. 서버에서 관리자로 지정:
 
